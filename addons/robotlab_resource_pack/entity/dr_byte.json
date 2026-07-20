@@ -1,0 +1,28 @@
+{
+  "format_version": "1.20.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "robotlab:dr_byte",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/dr_byte"
+      },
+      "geometry": {
+        "default": "geometry.dr_byte"
+      },
+      "render_controllers": [
+        "controller.render.dr_byte"
+      ],
+      "animations": {
+        "idle": "animation.dr_byte.idle"
+      },
+      "scripts": {
+        "animate": [
+          "idle"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "RobotLab Resource Pack",
+    "description": "Visual assets for Dr. Byte and the research lab",
+    "uuid": "1f4d9a34-0cc0-4338-a09e-7f9c5c5b0c24",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 20, 0]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "9554af87-43ff-4de5-9f06-e6b2b8cf55df",
+      "version": [1, 0, 0]
+    }
+  ]
+}

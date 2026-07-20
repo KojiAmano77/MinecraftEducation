@@ -1,0 +1,23 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "RobotLab Behavior Pack",
+    "description": "Dr. Byte dialogue and mission triggers for Minecraft Education",
+    "uuid": "7f6ab4d8-9d0e-4e55-b8e8-0fa1f5b9d183",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 20, 0]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "c4f9e17d-12f6-4c72-91c5-fd7f8a41ae88",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "1f4d9a34-0cc0-4338-a09e-7f9c5c5b0c24",
+      "version": [1, 0, 0]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "format_version": "1.20.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "robotlab:dr_byte",
+      "is_spawnable": true,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": ["robot", "dr_byte"]
+      },
+      "minecraft:interact": {
+        "interactions": [
+          {
+            "on_interact": "minecraft:entity_interact",
+            "use_item": false,
+            "spawn_item": false,
+            "interact_text": "Talk to Dr. Byte"
+          }
+        ]
+      }
+    },
+    "events": {
+      "minecraft:entity_interact": {
+        "run_command": {
+          "command": "tellraw @p {\"rawtext\":[{\"text\":\"やあ、私はロボット博士のドクター・バイトだ！\\n今日はロボットを使って畑を耕すプログラムを作るぞ。\\nMakeCodeを開いて、ロボットに命令を出してみよう！\"}]}"
+        }
+      }
+    }
+  }
+}
